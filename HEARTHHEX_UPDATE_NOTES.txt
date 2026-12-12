@@ -1,0 +1,25 @@
+HEARTHHEX - UPDATE 0.9 FOUNDATION
+
+Perubahan:
+- Menambahkan menu Homebrew terpisah di sidebar DM.
+- Homebrew kini memiliki bagian Monster & NPC dan Item Perlengkapan.
+- Form Monster/NPC yang sebelumnya berada di Compendium dipindahkan ke Homebrew.
+- Menambahkan pembuatan, edit, hapus, pencarian, dan filter untuk item Homebrew.
+- Item Homebrew disimpan di localStorage dengan key hearthhex_homebrew_items.
+- Compendium menjadi katalog referensi baca-saja untuk Monster/NPC dan perlengkapan.
+- Katalog perlengkapan Compendium menggabungkan data SRD yang sudah ada dengan item Homebrew.
+- Data creature lama dan sistem Encounter tetap menggunakan penyimpanan hearthhex_creatures agar kompatibilitas data lama terjaga.
+
+Catatan tahap berikutnya:
+- Impor/database Monster dan NPC dari D&D Beyond belum diintegrasikan pada versi ini.
+- Kategori Adventuring Gear dan Tools dari SRD resmi masih perlu dilengkapi.
+- Integrasi item ke Inventory karakter belum dikerjakan.
+- Compendium saat ini memakai koleksi makhluk lokal yang sudah ada, bukan database resmi D&D Beyond.
+
+Instalasi:
+1. Backup folder HearthHex lama.
+2. Ekstrak ZIP ini dan ganti file proyek lama dengan isi folder HearthHex.
+3. Di Termux jalankan: cd ~/HearthHex && npm install
+4. Jalankan: npm run dev
+
+Catatan: Jangan salin folder node_modules dari ZIP lama. Dependensi dibuat ulang melalui npm install pada perangkat.
