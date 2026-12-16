@@ -1,0 +1,155 @@
+.character-pdf-importer,
+.character-pdf-importer * {
+  box-sizing: border-box;
+}
+.character-pdf-importer {
+  width: 100%;
+  padding: 14px;
+  background: #1B1B1B;
+  border: 1px solid rgba(246, 246, 246, 0.09);
+  border-radius: 13px;
+  color: #F6F6F6;
+}
+.character-pdf-importer h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #F6F6F6;
+}
+.character-pdf-importer p {
+  margin: 0;
+  font-size: 12px;
+  color: #9E9E9E;
+  line-height: 1.5;
+}
+.character-pdf-upload {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 12px;
+  margin-top: 12px;
+  background: #111111;
+  border: 1px dashed rgba(255, 203, 116, 0.42);
+  border-radius: 10px;
+  color: #FFCB74;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.character-pdf-upload:hover {
+  border-color: #FFCB74;
+  background: #2F2F2F;
+}
+.character-pdf-upload input {
+  display: none;
+}
+.character-pdf-error {
+  margin-top: 8px !important;
+  color: #FF8E8E !important;
+}
+.character-pdf-result {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(246, 246, 246, 0.08);
+}
+.character-pdf-result h2 {
+  color: #F6F6F6;
+  margin-bottom: 4px;
+}
+.character-pdf-result h3 {
+  color: #FFCB74;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin: 16px 0 8px;
+}
+.character-pdf-result textarea {
+  width: 100%;
+  min-height: 200px;
+  padding: 10px;
+  background: #111111;
+  border: 1px solid rgba(246, 246, 246, 0.12);
+  border-radius: 9px;
+  color: #F6F6F6;
+  font-size: 12.5px;
+  resize: vertical;
+  line-height: 1.5;
+}
+.ability-score-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.ability-score-card,
+.combat-stat-card,
+.skill-card {
+  background: #111111;
+  border: 1px solid rgba(246, 246, 246, 0.08);
+  border-radius: 9px;
+}
+.ability-score-card {
+  padding: 10px 6px;
+  text-align: center;
+}
+.ability-score-card span,
+.combat-stat-card span {
+  display: block;
+  color: #FFCB74;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+.ability-score-card strong,
+.combat-stat-card strong {
+  display: block;
+  color: #F6F6F6;
+  font-size: 20px;
+}
+.combat-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.combat-stat-card {
+  padding: 10px;
+}
+.combat-stat-card:last-child {
+  grid-column: 1 / -1;
+}
+.combat-stat-card small {
+  color: #9E9E9E;
+  font-size: 11px;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.skill-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 9px 10px;
+}
+.skill-card span {
+  color: #F6F6F6;
+  font-size: 12px;
+}
+.skill-card strong {
+  color: #FFCB74;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.skill-card.proficient {
+  border-color: rgba(255, 203, 116, 0.45);
+  background: #2F2F2F;
+}
+@media (max-width: 480px) {
+  .ability-score-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

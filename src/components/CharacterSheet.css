@@ -1,0 +1,154 @@
+.character-sheet {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 14px;
+  box-sizing: border-box;
+  background: #1B1B1B;
+  border: 1px solid rgba(246, 246, 246, 0.12);
+  border-radius: 13px;
+  color: #F6F6F6;
+}
+.character-sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(246, 246, 246, 0.08);
+}
+.character-sheet-header small {
+  color: #FFCB74;
+  letter-spacing: 1.4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.character-sheet-header h2 {
+  margin: 3px 0 0;
+  font-size: 17px;
+  color: #F6F6F6;
+}
+.character-sheet-header button {
+  background: #2F2F2F;
+  border: 1px solid rgba(246, 246, 246, 0.14);
+  color: #F6F6F6;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.character-basic-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.character-basic-info label,
+.character-combat-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #9E9E9E;
+  font-size: 11px;
+  font-weight: 600;
+}
+.character-basic-info input,
+.character-combat-grid input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  background: #2F2F2F;
+  border: 1px solid rgba(246, 246, 246, 0.12);
+  border-radius: 8px;
+  color: #F6F6F6;
+  font-size: 13px;
+  outline: none;
+}
+.character-basic-info input:focus,
+.character-combat-grid input:focus {
+  border-color: #FFCB74;
+}
+.character-sheet form > button {
+  padding: 8px 14px;
+  background: #FFCB74;
+  border: none;
+  border-radius: 8px;
+  color: #111111;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.character-combat-info,
+.character-abilities {
+  margin-top: 14px;
+  padding: 12px;
+  background: #111111;
+  border: 1px solid rgba(246, 246, 246, 0.08);
+  border-radius: 10px;
+}
+.character-combat-info h3,
+.character-abilities h3 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #FFCB74;
+}
+.character-combat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.character-ability-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+.character-ability-grid label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 5px;
+  background: #1B1B1B;
+  border: 1px solid rgba(246, 246, 246, 0.08);
+  border-radius: 9px;
+}
+.character-ability-grid label span {
+  color: #FFCB74;
+  font-weight: 700;
+  font-size: 11px;
+}
+.character-ability-grid input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 6px 2px;
+  background: #2F2F2F;
+  border: 1px solid rgba(246, 246, 246, 0.12);
+  border-radius: 6px;
+  color: #F6F6F6;
+  font-size: 16px;
+  font-weight: 700;
+}
+.ability-modifier {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #2F2F2F;
+  border: 1px solid rgba(255, 203, 116, 0.45);
+  color: #FFCB74;
+  font-size: 14px;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .character-basic-info,
+  .character-combat-grid { grid-template-columns: 1fr; }
+  .character-ability-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
