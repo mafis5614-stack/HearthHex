@@ -7,6 +7,14 @@
     <title>hearthhex</title>
   </head>
   <body>
+<script>
+window.addEventListener("error", e => {
+  document.body.innerHTML = "<pre style=\"color:#ff7777;background:#171717;padding:20px;white-space:pre-wrap\">JS ERROR:\n" + (e.error?.stack || e.message) + "</pre>";
+});
+window.addEventListener("unhandledrejection", e => {
+  document.body.innerHTML = "<pre style=\"color:#ff7777;background:#171717;padding:20px;white-space:pre-wrap\">PROMISE ERROR:\n" + (e.reason?.stack || e.reason) + "</pre>";
+});
+</script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
