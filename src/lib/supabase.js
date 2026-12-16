@@ -1,12 +1,23 @@
 import { createClient } from '@supabase/supabase-js'
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
-const supabaseKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
+const cleanEnv = (val) =>
+  typeof val === 'string' ? val.trim().replace(/^["']|["']$/g, '') : ''
 
-// true kalau kedua variabel env terisi
-export const envReady = Boolean(supabaseUrl && supabaseKey)
+const supabaseUrl = cleanEnv(import.meta.env.VITE_SUPABASE_URL)
+const supabaseKey = cleanEnv(import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY)
 
-// Kalau env kosong, supabase bernilai null (bukan crash saat dibuka)
+let isValidUrl = false
+try {
+  if (supabaseUrl) {
+    const parsed = new URL(supabaseUrl)
+    isValidUrl = parsed.protocol === 'https:' || parsed.protocol === 'http:'
+  }
+} catch {
+  isValidUrl = false
+}
+
+export const envReady = Boolean(isValidUrl && supabaseKey)
+
 export const supabase = envReady
   ? createClient(supabaseUrl, supabaseKey)
   : null
