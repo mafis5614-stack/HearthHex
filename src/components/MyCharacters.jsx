@@ -64,7 +64,6 @@ export default function MyCharacters() {
       return
     }
 
-    await supabase.from('campaign_characters').delete().eq('character_id', character.id)
 
     const { error } = await supabase
       .from('characters')
